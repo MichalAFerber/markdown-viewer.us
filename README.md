@@ -34,16 +34,16 @@ runs locally in your browser.
 - 📱 **Mobile-first** & responsive, with safe-area support for notched phones.
 - 🔒 **Safe by default** — output is sanitized with DOMPurify, so a malicious
   file can't run scripts. Your files never leave your device.
-- 🪶 **One file, no build** — `index.html` is self-contained (~78 KB) and the
+- 🪶 **No build** — `index.html` and `app.js` are self-contained (~131 KB), and the
   viewer works offline, even straight from `file://`.
 - 📊 **Privacy-friendly analytics** — the hosted site uses a self-hosted,
   cookieless [Plausible](https://plausible.io/) instance (see [Privacy](#privacy)).
 
 ## Quick start
 
-**Just open it.** Download [`index.html`](index.html), double-click it, and
-you're done — it runs locally with no server, no build, and no internet
-connection.
+**Just open it.** Download this repository (**Code → Download ZIP**), unzip it, and
+double-click `index.html` — no server, no build, no internet needed. Keep `app.js`
+beside `index.html`; the page needs both.
 
 Prefer a local server?
 
@@ -75,7 +75,8 @@ Cloudflare creates the DNS record and provisions SSL for you.
 
 ## How it works
 
-Everything is in [`index.html`](index.html):
+Everything is in [`index.html`](index.html) (the page and its libraries) and
+[`app.js`](app.js) (the app logic):
 
 - Your HTML/CSS/UI and the app logic — no build step, no tooling.
 - [**marked**](https://github.com/markedjs/marked) `v12.0.2` (MIT) for Markdown → HTML, with GitHub-Flavored Markdown (tables, task lists, strikethrough, fenced code).
